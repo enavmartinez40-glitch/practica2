@@ -1,0 +1,100 @@
+
+      <body>
+         <form method="get" action="">
+            <!-- Diseño del formulario -->
+         </form>
+      </body>
+
+        <p>
+            <label for="nombre">Nombre(s)</label><br>
+            <input type="text"  id="nombre" name="nombre" autofocus>
+        </p>
+        <p>
+            <label for="apellidos">Apellidos</label><br>
+            <input type="text"  id="apellidos" name="apellidos" required size="40" placeholder="Escriba Apellidos">
+        </p>
+        <p>
+            <label for="edad">Edad</label><br>
+            <input type="text"  id="edad" name="edad" required pattern="[0-9]+" placeholder="Tu edad" title="solo numeros">
+        </p>
+       
+        <p>
+            <input type="hidden" name="confidencial" value="12678">
+        </p>
+        <p>
+            <label for="contraseña">Contraseña</label><br>
+            <input type="password"  id="contraseña" name="contraseña" required  placeholder="Escriba Contraseña">
+        </p>
+        <p>
+            <label for="comentarios">Comentarios</label><br>
+            <textarea id="comentarios" name="comentarios" required  rows="8" cols="40">Su comentario</textarea>
+        </p>
+
+        
+         <p>
+            <label for="pais">País</label><br>
+            <select name="pais" id="pais" required>
+                <option value="" >Seleccione</option>
+                <option value="arg" >Argentina</option>
+                <option value="mex" >México</option>
+                <option value="ven" >Venezuela</option>
+
+            </select>
+        </p>
+         <p>
+            <label for="imagen">Seleccione imagen ...</label><br>
+            <input type="file" name="imagen" id="imagen">
+        </p>
+
+        
+         <p>
+        <label>Seleccione Sistema Operativo</label><br>
+        <input type="radio" id="so" name="so">Windows<br>
+        <input type="radio" id="so" name="so">Linux<br>
+        <input type="radio" id="so" name="so">Mac<br>
+        </p>
+         
+        <p>
+        <label>Seleccione </label><br>
+        <input type="checkbox" id="htnl" name="html">HTML 5<br>
+        <input type="checkbox" id="css" name="css">CSS<br>
+        <input type="checkbox" id="javascript" name="javascript">Javascript<br>
+        </p>
+
+         <p>
+            <label for="correo">Correo Electrónico</label><br>
+            <input type="mail" id="correo" name="correo" require placeholder="Correo Electrónico">
+         </p>
+         <p>
+            <label for="fecha">Fecha</label><br>
+            <input type="date" id="fecha" name="fecha" require placeholder="Fecha de Nacimiento">
+         </p>
+         <p>
+            <label for="hora">Hora</label><br>
+            <input type="time" id="hora" name="hora" require placeholder="Hora de registro">
+         </p>
+          <p>
+            <label for="numero">Número</label><br>
+            <input type="number" id="numero" name="numero" require placeholder="Solo números" min="1 max
+            100000" step="5">
+         </p>
+
+         <p>
+            <label for="rango">Rango Valores</label><br>
+            <input type="range" id="rango" name="rango" require placeholder="Rango de números" min="1 max
+            1000" step="15">
+         </p>
+         
+    
+          <p>
+            <button>Agregar</button>&nbsp;&nbsp;<button>Modificar</button>&nbsp;&nbsp;<button>Eliminar</button>
+          </p>
+         <p>
+            <!-- Este boton solo deve aparecer una sola vez -->
+            <input type="submit" value="Aceptar"  id="remitir">&nbsp;&nbsp;
+            <!-- Su función es para limpiar los daos ´roporcionados en el formulario -->
+            <input type="reset" value="Limpiar Formulario" >
+        </p>  
+      </form>
+      </body>
+      </html>
